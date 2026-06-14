@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">🎬 CINECONNECT</a>
+            <ul class="navbar-menu">
+                <li><a href="user-dashboard.html">Dashboard</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="navbar-user">
+                <a href="profile.html">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User" class="user-avatar">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">My Friends</h1>
+            </div>
+
+            <!-- Search Friends -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for friends..." class="search-input">
+                    <button class="search-btn">🔍 Search</button>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab active" data-tab="friends">All Friends (0)</button>
+                <button class="tab" data-tab="requests">Friend Requests (0)</button>
+                <button class="tab" data-tab="sent">Sent Requests (0)</button>
+            </div>
+
+            <!-- All Friends Tab -->
+            <div class="tab-content active" id="friends">
+                <section class="section">
+                    <div class="grid grid-4 friends-grid">
+                        <!-- Friends loaded dynamically from database -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading friends...</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Friend Requests Tab -->
+            <div class="tab-content" id="requests">
+                <section class="section">
+                    <h3>Pending Friend Requests</h3>
+                    <div class="grid grid-4 requests-grid">
+                        <!-- Requests loaded dynamically from database -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading requests...</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sent Requests Tab -->
+            <div class="tab-content" id="sent">
+                <section class="section">
+                    <h3>Friend Requests You Sent</h3>
+                    <div class="grid grid-4 sent-grid">
+                        <!-- Sent requests loaded dynamically from database -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading sent requests...</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

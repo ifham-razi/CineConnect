@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write Review - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">🎬 CINECONNECT</a>
+            <ul class="navbar-menu">
+                <li><a href="user-dashboard.html">Dashboard</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="navbar-user">
+                <a href="profile.html">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User" class="user-avatar">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="form-container" style="max-width: 800px;">
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=200&h=300" alt="Movie" style="width: 150px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); margin-bottom: 1rem;">
+                    <h2>Write a Review</h2>
+                    <h3 style="color: var(--text-secondary);">The Last Adventure (2023)</h3>
+                </div>
+
+                <form class="review-form">
+                    <div class="form-group">
+                        <label class="form-label">Your Rating (1-10)</label>
+                        <div style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem;">
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="1">1</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="2">2</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="3">3</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="4">4</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="5">5</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="6">6</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="7">7</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="8">8</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="9">9</button>
+                            <button type="button" class="btn btn-outline btn-sm rating-btn" data-rating="10">10</button>
+                        </div>
+                        <input type="hidden" id="rating" name="rating" required>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Click a number to select your rating</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="review" class="form-label">Your Review</label>
+                        <textarea id="review" name="review" class="form-textarea" rows="10" placeholder="Share your thoughts about this movie... What did you like? What could be better?" required></textarea>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Minimum 50 characters</p>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="spoilers" name="spoilers">
+                            <label for="spoilers">This review contains spoilers</label>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <button type="submit" class="btn btn-primary btn-lg">Submit Review</button>
+                        <a href="movie-detail.html" class="btn btn-secondary btn-lg">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Rating button functionality
+        const ratingBtns = document.querySelectorAll('.rating-btn');
+        const ratingInput = document.getElementById('rating');
+
+        ratingBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                ratingBtns.forEach(b => {
+                    b.classList.remove('btn-primary');
+                    b.classList.add('btn-outline');
+                });
+                btn.classList.remove('btn-outline');
+                btn.classList.add('btn-primary');
+                ratingInput.value = btn.dataset.rating;
+            });
+        });
+    </script>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

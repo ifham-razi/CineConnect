@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Parties & Events - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">🎬 CINECONNECT</a>
+            <ul class="navbar-menu">
+                <li><a href="user-dashboard.html">Dashboard</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="navbar-user">
+                <a href="profile.html">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User" class="user-avatar">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Watch Parties & Events</h1>
+                <a href="event-create.html" class="btn btn-primary">🎉 Create Event</a>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="tabs">
+                <button class="tab active" data-tab="upcoming">Upcoming Events</button>
+                <button class="tab" data-tab="myevents">My Events</button>
+                <button class="tab" data-tab="past">Past Events</button>
+            </div>
+
+            <!-- Upcoming Events -->
+            <div class="tab-content active" id="upcoming">
+                <section class="section">
+                    <div class="grid grid-3 events-grid">
+                        <!-- Events loaded dynamically from database -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading events...</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- My Events Tab -->
+            <div class="tab-content" id="myevents">
+                <section class="section">
+                    <h3>Events You're Hosting</h3>
+                    <div class="grid grid-3 hosting-grid">
+                        <!-- Hosting events loaded dynamically -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading your hosted events...</p>
+                    </div>
+
+                    <h3 style="margin-top: 2rem;">Events You're Attending</h3>
+                    <div class="grid grid-3 attending-grid">
+                        <!-- Attending events loaded dynamically -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading events you're attending...</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Past Events Tab -->
+            <div class="tab-content" id="past">
+                <section class="section">
+                    <div class="grid grid-3 past-grid">
+                        <!-- Past events loaded dynamically -->
+                        <p class="loading-text" style="grid-column: 1/-1; text-align: center;">Loading past events...</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

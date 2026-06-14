@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">🎬 CINECONNECT</a>
+            <ul class="navbar-menu">
+                <li><a href="user-dashboard.html">Dashboard</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="navbar-user">
+                <a href="profile.html">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User" class="user-avatar">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Notifications</h1>
+                <button class="btn btn-outline mark-all-read">Mark All as Read</button>
+            </div>
+
+            <section class="section notifications-list">
+                <!-- Notifications loaded dynamically from database -->
+                <p class="loading-text" style="text-align: center; color: var(--text-secondary);">Loading notifications...</p>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

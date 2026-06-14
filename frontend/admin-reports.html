@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports & Analytics - Admin - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="admin-dashboard.html" class="navbar-logo">🎬 CINECONNECT ADMIN</a>
+            <ul class="navbar-menu">
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                <li><a href="admin-movies.html">Movies</a></li>
+                <li><a href="admin-users.html">Users</a></li>
+                <li><a href="admin-reports.html" class="active">Reports</a></li>
+            </ul>
+            <div class="navbar-user">
+                <span style="margin-right: 1rem; color: var(--text-secondary);">Admin One</span>
+                <a href="index.html" class="btn btn-secondary btn-sm">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Reports & Analytics</h1>
+                <button class="btn btn-primary">📥 Export All Reports</button>
+            </div>
+
+            <!-- Report Tabs -->
+            <div class="tabs">
+                <button class="tab active">Top Movies</button>
+                <button class="tab">Active Users</button>
+                <button class="tab">Popular Forums</button>
+                <button class="tab">Audit Logs</button>
+            </div>
+
+            <!-- Top Movies Tab -->
+            <div class="tab-content active">
+                <section class="section">
+                    <div class="section-header">
+                        <h2 class="section-title">Top Movies by Views</h2>
+                        <button class="btn btn-outline">📥 Export CSV</button>
+                    </div>
+                    <div class="data-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Movie</th>
+                                    <th>Release Year</th>
+                                    <th>Views</th>
+                                    <th>Avg Rating</th>
+                                    <th>Total Reviews</th>
+                                    <th>Trend</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>🥇 1</td>
+                                    <td><strong>Space Odyssey</strong></td>
+                                    <td>2024</td>
+                                    <td>2,156</td>
+                                    <td>⭐ 8.0</td>
+                                    <td>347</td>
+                                    <td><span class="badge badge-success">↑ 15%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>🥈 2</td>
+                                    <td><strong>The Last Adventure</strong></td>
+                                    <td>2023</td>
+                                    <td>1,234</td>
+                                    <td>⭐ 9.5</td>
+                                    <td>289</td>
+                                    <td><span class="badge badge-success">↑ 8%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>🥉 3</td>
+                                    <td><strong>Laugh Out Loud</strong></td>
+                                    <td>2022</td>
+                                    <td>892</td>
+                                    <td>⭐ 7.5</td>
+                                    <td>156</td>
+                                    <td><span class="badge badge-warning">↓ 3%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td><strong>Midnight Terror</strong></td>
+                                    <td>2023</td>
+                                    <td>743</td>
+                                    <td>⭐ 7.0</td>
+                                    <td>98</td>
+                                    <td><span class="badge badge-success">↑ 12%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td><strong>Heartstrings</strong></td>
+                                    <td>2021</td>
+                                    <td>567</td>
+                                    <td>⭐ 6.5</td>
+                                    <td>87</td>
+                                    <td><span class="badge badge-secondary">→ 0%</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="section-header" style="margin-top: 3rem;">
+                        <h2 class="section-title">Top Movies by Rating</h2>
+                    </div>
+                    <div class="data-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Movie</th>
+                                    <th>Avg Rating</th>
+                                    <th>Total Reviews</th>
+                                    <th>Views</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>🥇 1</td>
+                                    <td><strong>The Last Adventure</strong></td>
+                                    <td>⭐ 9.5</td>
+                                    <td>289</td>
+                                    <td>1,234</td>
+                                </tr>
+                                <tr>
+                                    <td>🥈 2</td>
+                                    <td><strong>Space Odyssey</strong></td>
+                                    <td>⭐ 8.0</td>
+                                    <td>347</td>
+                                    <td>2,156</td>
+                                </tr>
+                                <tr>
+                                    <td>🥉 3</td>
+                                    <td><strong>Laugh Out Loud</strong></td>
+                                    <td>⭐ 7.5</td>
+                                    <td>156</td>
+                                    <td>892</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Active Users Tab -->
+            <div class="tab-content">
+                <section class="section">
+                    <div class="section-header">
+                        <h2 class="section-title">Most Active Users</h2>
+                        <button class="btn btn-outline">📥 Export CSV</button>
+                    </div>
+                    <div class="data-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>User</th>
+                                    <th>Posts Created</th>
+                                    <th>Reviews Written</th>
+                                    <th>Comments Made</th>
+                                    <th>Events Hosted</th>
+                                    <th>Total Activity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>🥇 1</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <img src="https://i.pravatar.cc/150?img=3" alt="Bob" style="width: 40px; height: 40px; border-radius: 50%;">
+                                            <strong>Bob Smith</strong>
+                                        </div>
+                                    </td>
+                                    <td>24</td>
+                                    <td>12</td>
+                                    <td>67</td>
+                                    <td>5</td>
+                                    <td><strong>108</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>🥈 2</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <img src="https://i.pravatar.cc/150?img=1" alt="Alice" style="width: 40px; height: 40px; border-radius: 50%;">
+                                            <strong>Alice Johnson</strong>
+                                        </div>
+                                    </td>
+                                    <td>18</td>
+                                    <td>7</td>
+                                    <td>52</td>
+                                    <td>4</td>
+                                    <td><strong>81</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>🥉 3</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <img src="https://i.pravatar.cc/150?img=5" alt="Carol" style="width: 40px; height: 40px; border-radius: 50%;">
+                                            <strong>Carol Davis</strong>
+                                        </div>
+                                    </td>
+                                    <td>15</td>
+                                    <td>5</td>
+                                    <td>43</td>
+                                    <td>3</td>
+                                    <td><strong>66</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <img src="https://i.pravatar.cc/150?img=9" alt="Eve" style="width: 40px; height: 40px; border-radius: 50%;">
+                                            <strong>Eve Brown</strong>
+                                        </div>
+                                    </td>
+                                    <td>12</td>
+                                    <td>9</td>
+                                    <td>38</td>
+                                    <td>2</td>
+                                    <td><strong>61</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                            <img src="https://i.pravatar.cc/150?img=7" alt="Dave" style="width: 40px; height: 40px; border-radius: 50%;">
+                                            <strong>Dave Wilson</strong>
+                                        </div>
+                                    </td>
+                                    <td>10</td>
+                                    <td>3</td>
+                                    <td>31</td>
+                                    <td>1</td>
+                                    <td><strong>45</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Popular Forums Tab -->
+            <div class="tab-content">
+                <section class="section">
+                    <div class="section-header">
+                        <h2 class="section-title">Most Popular Discussion Forums</h2>
+                        <button class="btn btn-outline">📥 Export CSV</button>
+                    </div>
+                    <div class="data-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Movie</th>
+                                    <th>Total Posts</th>
+                                    <th>Total Comments</th>
+                                    <th>Total Likes</th>
+                                    <th>Engagement Score</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>🥇 1</td>
+                                    <td><strong>The Last Adventure</strong></td>
+                                    <td>89</td>
+                                    <td>456</td>
+                                    <td>1,234</td>
+                                    <td><strong>1,779</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>🥈 2</td>
+                                    <td><strong>Space Odyssey</strong></td>
+                                    <td>67</td>
+                                    <td>342</td>
+                                    <td>987</td>
+                                    <td><strong>1,396</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>🥉 3</td>
+                                    <td><strong>Laugh Out Loud</strong></td>
+                                    <td>54</td>
+                                    <td>267</td>
+                                    <td>678</td>
+                                    <td><strong>999</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>4</td>
+                                    <td><strong>Midnight Terror</strong></td>
+                                    <td>42</td>
+                                    <td>198</td>
+                                    <td>543</td>
+                                    <td><strong>783</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td><strong>Heartstrings</strong></td>
+                                    <td>31</td>
+                                    <td>145</td>
+                                    <td>412</td>
+                                    <td><strong>588</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Audit Logs Tab -->
+            <div class="tab-content">
+                <section class="section">
+                    <div class="section-header">
+                        <h2 class="section-title">Admin Audit Logs</h2>
+                        <button class="btn btn-outline">📥 Export CSV</button>
+                    </div>
+
+                    <!-- Filter -->
+                    <div class="filter-bar" style="margin-bottom: 2rem;">
+                        <div class="filter-group">
+                            <label class="filter-label">Admin</label>
+                            <select class="filter-select">
+                                <option>All Admins</option>
+                                <option>Admin One</option>
+                                <option>Admin Two</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Operation</label>
+                            <select class="filter-select">
+                                <option>All Operations</option>
+                                <option>Add Movie</option>
+                                <option>Update Movie</option>
+                                <option>Delete Review</option>
+                                <option>Moderate Post</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Date Range</label>
+                            <select class="filter-select">
+                                <option>Last 7 Days</option>
+                                <option>Last 30 Days</option>
+                                <option>Last 90 Days</option>
+                                <option>All Time</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="data-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Log ID</th>
+                                    <th>Admin</th>
+                                    <th>Operation</th>
+                                    <th>Target Table</th>
+                                    <th>Record ID</th>
+                                    <th>Timestamp</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#1</td>
+                                    <td>Admin One</td>
+                                    <td><span class="badge badge-success">Add Movie</span></td>
+                                    <td>movie</td>
+                                    <td>#1</td>
+                                    <td>Nov 14, 2024 3:45 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>#2</td>
+                                    <td>Admin One</td>
+                                    <td><span class="badge badge-info">Update Movie</span></td>
+                                    <td>movie</td>
+                                    <td>#2</td>
+                                    <td>Nov 14, 2024 2:30 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>#3</td>
+                                    <td>Admin Two</td>
+                                    <td><span class="badge badge-warning">Delete Review</span></td>
+                                    <td>review</td>
+                                    <td>#3</td>
+                                    <td>Nov 14, 2024 11:20 AM</td>
+                                </tr>
+                                <tr>
+                                    <td>#4</td>
+                                    <td>Admin One</td>
+                                    <td><span class="badge badge-success">Add Genre</span></td>
+                                    <td>genre</td>
+                                    <td>#6</td>
+                                    <td>Nov 13, 2024 5:15 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>#5</td>
+                                    <td>Admin Two</td>
+                                    <td><span class="badge badge-warning">Moderate Post</span></td>
+                                    <td>post</td>
+                                    <td>#2</td>
+                                    <td>Nov 13, 2024 10:00 AM</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn">Previous</button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">Next</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tabContents.forEach(tc => tc.classList.remove('active'));
+                tab.classList.add('active');
+                tabContents[index].classList.add('active');
+            });
+        });
+    </script>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

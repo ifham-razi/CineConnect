@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="admin-dashboard.html" class="navbar-logo">🎬 CINECONNECT ADMIN</a>
+            <ul class="navbar-menu">
+                <li><a href="admin-dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="admin-movies.html">Movies</a></li>
+                <li><a href="admin-users.html">Users</a></li>
+                <li><a href="admin-reports.html">Reports</a></li>
+            </ul>
+            <div class="navbar-user">
+                <span style="margin-right: 1rem; color: var(--text-secondary);">Admin One</span>
+                <a href="index.html" class="btn btn-secondary btn-sm">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Admin Dashboard</h1>
+                <div style="color: var(--text-secondary);">Welcome back, Admin!</div>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-card-icon">👥</div>
+                    <div class="stat-card-value">1,247</div>
+                    <div class="stat-card-label">Total Users</div>
+                </div>
+                <div class="stat-card blue">
+                    <div class="stat-card-icon">🎬</div>
+                    <div class="stat-card-value">156</div>
+                    <div class="stat-card-label">Total Movies</div>
+                </div>
+                <div class="stat-card green">
+                    <div class="stat-card-icon">⭐</div>
+                    <div class="stat-card-value">3,892</div>
+                    <div class="stat-card-label">Total Reviews</div>
+                </div>
+                <div class="stat-card orange">
+                    <div class="stat-card-icon">🎉</div>
+                    <div class="stat-card-value">67</div>
+                    <div class="stat-card-label">Active Events</div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Recent User Activity</h2>
+                </div>
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Activity</th>
+                                <th>Movie</th>
+                                <th>Time</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Alice Johnson</td>
+                                <td><span class="badge badge-success">Review Posted</span></td>
+                                <td>The Last Adventure</td>
+                                <td>10 mins ago</td>
+                                <td><button class="btn btn-outline btn-sm">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>Bob Smith</td>
+                                <td><span class="badge badge-info">Event Created</span></td>
+                                <td>Space Odyssey</td>
+                                <td>1 hour ago</td>
+                                <td><button class="btn btn-outline btn-sm">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>Carol Davis</td>
+                                <td><span class="badge badge-primary">Post Created</span></td>
+                                <td>The Last Adventure</td>
+                                <td>2 hours ago</td>
+                                <td><button class="btn btn-outline btn-sm">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>Dave Wilson</td>
+                                <td><span class="badge badge-success">Review Posted</span></td>
+                                <td>Laugh Out Loud</td>
+                                <td>3 hours ago</td>
+                                <td><button class="btn btn-outline btn-sm">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>Eve Brown</td>
+                                <td><span class="badge badge-warning">User Registered</span></td>
+                                <td>-</td>
+                                <td>5 hours ago</td>
+                                <td><button class="btn btn-outline btn-sm">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- System Logs -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Recent Admin Actions (Audit Log)</h2>
+                    <a href="admin-reports.html" class="btn btn-outline">View All Logs</a>
+                </div>
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Admin</th>
+                                <th>Operation</th>
+                                <th>Target</th>
+                                <th>Record ID</th>
+                                <th>Timestamp</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Admin One</td>
+                                <td><span class="badge badge-success">Add Movie</span></td>
+                                <td>movie</td>
+                                <td>#1</td>
+                                <td>Nov 14, 2024 3:45 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Admin One</td>
+                                <td><span class="badge badge-info">Update Movie</span></td>
+                                <td>movie</td>
+                                <td>#2</td>
+                                <td>Nov 14, 2024 2:30 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Admin Two</td>
+                                <td><span class="badge badge-warning">Delete Review</span></td>
+                                <td>review</td>
+                                <td>#3</td>
+                                <td>Nov 14, 2024 11:20 AM</td>
+                            </tr>
+                            <tr>
+                                <td>Admin One</td>
+                                <td><span class="badge badge-success">Add Genre</span></td>
+                                <td>genre</td>
+                                <td>#6</td>
+                                <td>Nov 13, 2024 5:15 PM</td>
+                            </tr>
+                            <tr>
+                                <td>Admin Two</td>
+                                <td><span class="badge badge-warning">Moderate Post</span></td>
+                                <td>post</td>
+                                <td>#2</td>
+                                <td>Nov 13, 2024 10:00 AM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Quick Actions</h2>
+                </div>
+                <div class="grid grid-4">
+                    <a href="admin-movies.html" class="movie-card" style="cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400" alt="Add Movie" class="movie-poster" style="height: 200px;">
+                        <div class="movie-info">
+                            <h3 class="movie-title">➕ Add New Movie</h3>
+                        </div>
+                    </a>
+                    <a href="admin-users.html" class="movie-card" style="cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400" alt="Manage Users" class="movie-poster" style="height: 200px;">
+                        <div class="movie-info">
+                            <h3 class="movie-title">👥 Manage Users</h3>
+                        </div>
+                    </a>
+                    <a href="admin-reports.html" class="movie-card" style="cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="View Reports" class="movie-poster" style="height: 200px;">
+                        <div class="movie-info">
+                            <h3 class="movie-title">📊 View Reports</h3>
+                        </div>
+                    </a>
+                    <a href="community.html" class="movie-card" style="cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400" alt="Moderate Content" class="movie-poster" style="height: 200px;">
+                        <div class="movie-info">
+                            <h3 class="movie-title">🛡️ Moderate Content</h3>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

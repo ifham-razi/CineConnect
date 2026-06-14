@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">🎬 CINECONNECT</a>
+            <ul class="navbar-menu">
+                <li><a href="user-dashboard.html">Dashboard</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="community.html" class="active">Community</a></li>
+            </ul>
+            <div class="navbar-user">
+                <a href="profile.html">
+                    <img src="https://i.pravatar.cc/150?img=1" alt="User" class="user-avatar">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Community Discussions</h1>
+                <button class="btn btn-primary" id="create-post-btn">Create New Post</button>
+            </div>
+
+            <!-- Filter by Movie -->
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label class="filter-label">Filter by Movie</label>
+                    <select class="filter-select">
+                        <option>All Movies</option>
+                        <option>The Last Adventure</option>
+                        <option>Space Odyssey</option>
+                        <option>Laugh Out Loud</option>
+                        <option>Heartstrings</option>
+                        <option>Midnight Terror</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Sort By</label>
+                    <select class="filter-select">
+                        <option>Most Recent</option>
+                        <option>Most Liked</option>
+                        <option>Most Commented</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Posts Feed -->
+            <section class="section">
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=1" alt="Alice" class="post-avatar">
+                        <div class="post-user-info">
+                            <div class="post-username">Alice Johnson</div>
+                            <div class="post-time">2 hours ago • The Last Adventure</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Just finished watching The Last Adventure. What an incredible journey! Who else loved it? The cinematography was absolutely stunning, especially the mountain scenes. I can't stop thinking about the ending!
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn liked">❤️ 24 Likes</button>
+                        <button class="action-btn">💬 5 Comments</button>
+                        <button class="action-btn">🔗 Share</button>
+                    </div>
+
+                    <!-- Comments -->
+                    <div class="comments-section">
+                        <div class="comment">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Bob" class="comment-avatar">
+                            <div class="comment-content">
+                                <div class="comment-username">Bob Smith</div>
+                                <div class="comment-text">I completely agree! The ending was especially powerful. Did you notice the symbolism in the final scene?</div>
+                                <div style="margin-top: 0.5rem;">
+                                    <button class="action-btn" style="font-size: 0.85rem;">❤️ 3</button>
+                                    <button class="action-btn" style="font-size: 0.85rem;">Reply</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comment">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Carol" class="comment-avatar">
+                            <div class="comment-content">
+                                <div class="comment-username">Carol Davis</div>
+                                <div class="comment-text">The cinematography was award-worthy for sure. Best movie I've seen this year!</div>
+                                <div style="margin-top: 0.5rem;">
+                                    <button class="action-btn" style="font-size: 0.85rem;">❤️ 5</button>
+                                    <button class="action-btn" style="font-size: 0.85rem;">Reply</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Comment Input -->
+                        <div style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+                            <input type="text" class="form-input" placeholder="Write a comment..." style="flex: 1;">
+                            <button class="btn btn-primary btn-sm">Post</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=3" alt="Bob" class="post-avatar">
+                        <div class="post-user-info">
+                            <div class="post-username">Bob Smith</div>
+                            <div class="post-time">5 hours ago • Space Odyssey</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Space Odyssey has the best visual effects I have ever seen. The space scenes were breathtaking! Anyone else planning to rewatch it?
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn">❤️ 18 Likes</button>
+                        <button class="action-btn">💬 3 Comments</button>
+                        <button class="action-btn">🔗 Share</button>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Carol" class="post-avatar">
+                        <div class="post-user-info">
+                            <div class="post-username">Carol Davis</div>
+                            <div class="post-time">1 day ago • The Last Adventure</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        The character development in The Last Adventure was phenomenal. Each character had depth and their own story arc. What did everyone think of the protagonist's journey?
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn">❤️ 15 Likes</button>
+                        <button class="action-btn">💬 7 Comments</button>
+                        <button class="action-btn">🔗 Share</button>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <img src="https://i.pravatar.cc/150?img=7" alt="Dave" class="post-avatar">
+                        <div class="post-user-info">
+                            <div class="post-username">Dave Wilson</div>
+                            <div class="post-time">2 days ago • Laugh Out Loud</div>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        Laugh Out Loud had me in stitches! That one scene with the dog had me crying from laughter! 😂 Perfect comedy timing throughout.
+                    </div>
+                    <div class="post-actions">
+                        <button class="action-btn">❤️ 31 Likes</button>
+                        <button class="action-btn">💬 8 Comments</button>
+                        <button class="action-btn">🔗 Share</button>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="page-btn">Previous</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">Next</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

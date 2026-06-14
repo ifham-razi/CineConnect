@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Movies - Admin - CineConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="admin-dashboard.html" class="navbar-logo">🎬 CINECONNECT ADMIN</a>
+            <ul class="navbar-menu">
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                <li><a href="admin-movies.html" class="active">Movies</a></li>
+                <li><a href="admin-users.html">Users</a></li>
+                <li><a href="admin-reports.html">Reports</a></li>
+            </ul>
+            <div class="navbar-user">
+                <span style="margin-right: 1rem; color: var(--text-secondary);">Admin One</span>
+                <a href="index.html" class="btn btn-secondary btn-sm">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Movie Management</h1>
+                <button class="btn btn-primary" onclick="document.getElementById('addMovieModal').classList.add('active')">➕ Add New Movie</button>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search movies..." class="search-input">
+                    <button class="search-btn">🔍 Search</button>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label class="filter-label">Genre</label>
+                    <select class="filter-select">
+                        <option>All Genres</option>
+                        <option>Action</option>
+                        <option>Comedy</option>
+                        <option>Drama</option>
+                        <option>Sci-Fi</option>
+                        <option>Horror</option>
+                        <option>Romance</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Year</label>
+                    <select class="filter-select">
+                        <option>All Years</option>
+                        <option>2024</option>
+                        <option>2023</option>
+                        <option>2022</option>
+                        <option>2021</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Sort By</label>
+                    <select class="filter-select">
+                        <option>Newest First</option>
+                        <option>Highest Rated</option>
+                        <option>Most Viewed</option>
+                        <option>Title A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Movies Table -->
+            <section class="section">
+                <div class="data-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Poster</th>
+                                <th>Title</th>
+                                <th>Year</th>
+                                <th>Genres</th>
+                                <th>Rating</th>
+                                <th>Views</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#1</td>
+                                <td><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=100" alt="Movie" style="width: 50px; height: 75px; border-radius: 4px;"></td>
+                                <td><strong>The Last Adventure</strong></td>
+                                <td>2023</td>
+                                <td>
+                                    <span class="badge badge-secondary">Action</span>
+                                    <span class="badge badge-secondary">Drama</span>
+                                </td>
+                                <td>⭐ 9.5</td>
+                                <td>1,234</td>
+                                <td class="table-actions">
+                                    <button class="btn btn-outline btn-sm">Edit</button>
+                                    <button class="btn btn-secondary btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#2</td>
+                                <td><img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=100" alt="Movie" style="width: 50px; height: 75px; border-radius: 4px;"></td>
+                                <td><strong>Laugh Out Loud</strong></td>
+                                <td>2022</td>
+                                <td>
+                                    <span class="badge badge-secondary">Comedy</span>
+                                    <span class="badge badge-secondary">Romance</span>
+                                </td>
+                                <td>⭐ 7.5</td>
+                                <td>892</td>
+                                <td class="table-actions">
+                                    <button class="btn btn-outline btn-sm">Edit</button>
+                                    <button class="btn btn-secondary btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#3</td>
+                                <td><img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=100" alt="Movie" style="width: 50px; height: 75px; border-radius: 4px;"></td>
+                                <td><strong>Space Odyssey</strong></td>
+                                <td>2024</td>
+                                <td>
+                                    <span class="badge badge-secondary">Sci-Fi</span>
+                                    <span class="badge badge-secondary">Action</span>
+                                </td>
+                                <td>⭐ 8.0</td>
+                                <td>2,156</td>
+                                <td class="table-actions">
+                                    <button class="btn btn-outline btn-sm">Edit</button>
+                                    <button class="btn btn-secondary btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#4</td>
+                                <td><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=100" alt="Movie" style="width: 50px; height: 75px; border-radius: 4px;"></td>
+                                <td><strong>Heartstrings</strong></td>
+                                <td>2021</td>
+                                <td>
+                                    <span class="badge badge-secondary">Romance</span>
+                                    <span class="badge badge-secondary">Drama</span>
+                                </td>
+                                <td>⭐ 6.5</td>
+                                <td>567</td>
+                                <td class="table-actions">
+                                    <button class="btn btn-outline btn-sm">Edit</button>
+                                    <button class="btn btn-secondary btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#5</td>
+                                <td><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=100" alt="Movie" style="width: 50px; height: 75px; border-radius: 4px;"></td>
+                                <td><strong>Midnight Terror</strong></td>
+                                <td>2023</td>
+                                <td>
+                                    <span class="badge badge-secondary">Horror</span>
+                                    <span class="badge badge-secondary">Drama</span>
+                                </td>
+                                <td>⭐ 7.0</td>
+                                <td>743</td>
+                                <td class="table-actions">
+                                    <button class="btn btn-outline btn-sm">Edit</button>
+                                    <button class="btn btn-secondary btn-sm">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="page-btn">Previous</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">Next</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Add Movie Modal -->
+    <div id="addMovieModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add New Movie</h2>
+                <button class="modal-close" onclick="document.getElementById('addMovieModal').classList.remove('active')">&times;</button>
+            </div>
+            <form id="addMovieForm">
+                <div class="form-group">
+                    <label class="form-label">Movie Title</label>
+                    <input type="text" id="movieTitle" class="form-input" placeholder="Enter movie title">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Synopsis</label>
+                    <textarea id="movieSynopsis" class="form-textarea" rows="4" placeholder="Enter movie synopsis"></textarea>
+                </div>
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label class="form-label">Release Year</label>
+                        <input type="number" id="movieYear" class="form-input" min="1900" max="2030" value="2024">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Poster Image URL</label>
+                        <input type="text" id="moviePoster" class="form-input" placeholder="https://example.com/poster.jpg">
+                    </div>
+                </div>
+                <div class="form-group" id="genreContainer">
+                    <label class="form-label">Genres (Select multiple)</label>
+                    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                        <!-- Genres will be loaded dynamically -->
+                    </div>
+                </div>
+                <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                    <button type="submit" class="btn btn-primary btn-lg">Add Movie</button>
+                    <button type="button" class="btn btn-secondary btn-lg" onclick="document.getElementById('addMovieModal').classList.remove('active')">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 CineConnect. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- JavaScript -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
